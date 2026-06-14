@@ -1,0 +1,349 @@
+/* Inter (24pt optical size) — resources/fonts */
+@font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 100;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-Thin.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: italic;
+    font-weight: 100;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-ThinItalic.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 200;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-ExtraLight.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: italic;
+    font-weight: 200;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-ExtraLightItalic.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-Light.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: italic;
+    font-weight: 300;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-LightItalic.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-Italic.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: italic;
+    font-weight: 500;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-MediumItalic.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: italic;
+    font-weight: 600;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-SemiBoldItalic.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-BoldItalic.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-ExtraBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: italic;
+    font-weight: 800;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-ExtraBoldItalic.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: normal;
+    font-weight: 900;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-Black.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Inter;
+    font-style: italic;
+    font-weight: 900;
+    font-display: swap;
+    src: url('../fonts/Inter_24pt-BlackItalic.ttf') format('truetype');
+}
+
+/* Manrope (24pt optical size) — resources/fonts */
+
+@font-face {
+    font-family: Manrope;
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url('../fonts/Manrope-Light.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Manrope;
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/Manrope-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Manrope;
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('../fonts/Manrope-Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Manrope;
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('../fonts/Manrope-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Manrope;
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('../fonts/Manrope-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Manrope;
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url('../fonts/Manrope-ExtraBold.ttf') format('truetype');
+}
+
+@theme {
+    --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.4;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: Manrope;
+}
+
+@media (max-width: 991px) {
+    body {
+        font-size: 16px;
+    }
+}
+
+/* Скрыть стрелки у input[type="number"] (Chrome, Safari, Edge) */
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type='number'] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+dl, ol, ul {
+    padding-left: 0;
+    list-style: none;
+    margin: 0;
+}
+
+li {
+    margin-right: 0;
+}
+
+div {
+    position: relative;
+}
+
+button, a {
+    font-family: Manrope;
+    transition: 0.5s;
+    text-decoration: none;
+    color: inherit;
+}
+
+.flex-1 {
+    flex: 1;
+}
+
+.button {
+    background-color: #1565C0;
+    color: white;
+    border: 0;
+    padding: 19px 56px;
+    border-radius: 8px;
+    font-family: Manrope;
+    transition: 0.5s;
+    font-size: 16px;
+    display: block;
+    width: max-content;
+}
+
+.button--with-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.button__icon {
+    display: block;
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+.button:hover {
+    opacity: 0.8;
+}
+
+button:focus,
+button:focus-visible,
+.button:focus,
+.button:focus-visible {
+    outline: none;
+    box-shadow: none;
+}
+
+h1 {
+    margin-bottom: 32px;
+    font-size: 32px;
+}
+
+@media (max-width: 992px) {
+    .button {
+        padding: 15px 30px;
+    }
+}
+
+.flex {
+    display: flex;
+}
+
+@media (min-width: 576px) {
+    .container, .container-sm {
+        max-width: 95%;
+    }
+}
+
+@media (min-width: 768px) {
+    .container, .container-md, .container-sm {
+        max-width: calc(95%);
+    }
+}
+
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1400px;
+    }
+}
+
+@media (max-width: 992px) {
+    .filters-button-all span {
+        display: none;
+    }
+
+    .filters-button-all {
+        width: 50px;
+        height: 50px;
+    }
+
+    .filters-button-all:before {
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .filters-button-all:after {
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+}
+
+@media (max-width: 768px) {
+
+}

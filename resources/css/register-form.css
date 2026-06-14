@@ -1,0 +1,182 @@
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.register-form-page {
+    max-width: 560px;
+    margin-bottom: 70px;
+    margin-top: 20px;
+}
+
+.register-form-page__login {
+    margin: 20px 0 0;
+    font-family: Manrope, sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    color: #344054;
+    text-align: center;
+}
+
+.register-form-page__login-link {
+    color: #1565c0;
+    text-decoration: underline;
+}
+
+.register-form-page__login-link:hover {
+    color: #0d47a1;
+}
+
+.register-form__field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.register-form__label {
+    font-family: Manrope, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #344054;
+}
+
+.register-form__input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #d0d5dd;
+    border-radius: 8px;
+    font-family: Manrope, sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    color: #101828;
+    background: #fff;
+    transition: border-color 0.2s;
+}
+
+.register-form__input:focus {
+    outline: none;
+    border-color: #1565c0;
+}
+
+.register-form__input.is-invalid {
+    border-color: #d92d20;
+}
+
+.register-form__field .select.select--single {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    align-self: stretch;
+}
+
+.register-form__field .select.select--single .select__content-wrapper {
+    width: 100%;
+}
+
+.register-form__field .select.select--single .select__title {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    padding-right: 40px;
+    font-family: Manrope, sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    color: #101828;
+}
+
+.register-form__field .select.select--single .select__content label {
+    padding: 15px 15px;
+    font-size: 16px;
+}
+
+.register-form__field.is-invalid .select.select--single .select__title,
+.register-form__field .select.select--single.is-invalid .select__title {
+    border-color: #d92d20;
+}
+
+.register-form__field.is-invalid .register-form__label {
+    color: #d92d20;
+}
+
+.register-form__error {
+    margin: 4px 0 0;
+    font-family: Manrope, sans-serif;
+    font-size: 13px;
+    line-height: 18px;
+    color: #d92d20;
+}
+
+.register-form__submit {
+    width: 100%;
+    padding: 15px 24px;
+    text-align: center;
+}
+
+.register-form__password {
+    position: relative;
+}
+
+.register-form__password-input {
+    padding-right: 44px;
+}
+
+.register-form__password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    border-radius: 6px;
+    color: #667085;
+    background: transparent;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.register-form__password-toggle:hover {
+    color: #344054;
+}
+
+.register-form__password-toggle:focus-visible {
+    outline: 2px solid #1565c0;
+    outline-offset: 2px;
+}
+
+.register-form__password-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.register-form__password-icon img {
+    display: block;
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    opacity: 0.8;
+}
+
+.register-form__password-icon--open {
+    display: none;
+}
+
+.register-form__password-toggle[aria-pressed='true'] .register-form__password-icon--closed {
+    display: none;
+}
+
+.register-form__password-toggle[aria-pressed='true'] .register-form__password-icon--open {
+    display: flex;
+}

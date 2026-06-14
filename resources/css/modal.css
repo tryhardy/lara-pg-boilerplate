@@ -1,0 +1,141 @@
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+.modal[hidden] {
+    display: none;
+}
+
+.modal.is-active {
+    display: flex;
+}
+
+.modal__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(16, 24, 40, 0.55);
+}
+
+.modal__dialog {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 640px;
+    max-height: calc(100vh - 48px);
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.modal--wide .modal__dialog {
+    max-width: 1100px;
+}
+
+.modal__close {
+    position: absolute;
+    right: 24px;
+    top: 20px;
+    z-index: 2;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: transparent;
+    background-image: url('../../public/images/close.svg');
+    background-position: center;
+    background-size: 20px;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+.modal__title {
+    flex-shrink: 0;
+    margin: 0;
+    padding: 28px 72px 20px 40px;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.25;
+    color: #101828;
+}
+
+.modal__title:empty {
+    display: none;
+    padding: 0;
+}
+
+.modal__body {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    padding: 0 24px 24px;
+}
+
+.modal-loading {
+    position: fixed;
+    inset: 0;
+    z-index: 1001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-loading[hidden] {
+    display: none;
+}
+
+.modal-loading.is-active {
+    display: flex;
+}
+
+.modal-loading__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(16, 24, 40, 0.55);
+}
+
+.modal-loading__spinner {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.modal-loading__spinner::before {
+    content: '';
+    width: 48px;
+    height: 48px;
+    border: 3px solid rgba(255, 255, 255, 0.35);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: modal-loading-spin 0.75s linear infinite;
+}
+
+.modal-loading__label {
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: 500;
+    color: #fff;
+}
+
+@keyframes modal-loading-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+html.modal-open,
+html.modal-loading-open {
+    overflow: hidden;
+}

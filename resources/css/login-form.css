@@ -1,0 +1,147 @@
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-form--modal {
+    padding: 0 16px 8px;
+}
+
+.login-form-page {
+    max-width: 480px;
+    margin-bottom: 70px;
+    margin-top: 20px;
+}
+
+.login-form-page__register {
+    margin: 20px 0 0;
+    font-family: Manrope, sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    color: #344054;
+    text-align: center;
+}
+
+.login-form-page__register-link {
+    color: #1565c0;
+    text-decoration: underline;
+}
+
+.login-form-page__register-link:hover {
+    color: #0d47a1;
+}
+
+.login-form__field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.login-form__label {
+    font-family: Manrope, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #344054;
+}
+
+.login-form__input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #d0d5dd;
+    border-radius: 8px;
+    font-family: Manrope, sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    color: #101828;
+    background: #fff;
+    transition: border-color 0.2s;
+}
+
+.login-form__input:focus {
+    outline: none;
+    border-color: #1565c0;
+}
+
+.login-form__input.is-invalid {
+    border-color: #d92d20;
+}
+
+.login-form__error {
+    margin: 4px 0 0;
+    font-family: Manrope, sans-serif;
+    font-size: 13px;
+    line-height: 18px;
+    color: #d92d20;
+}
+
+.login-form__submit {
+    width: 100%;
+    padding: 15px 24px;
+    text-align: center;
+}
+
+.login-form__password {
+    position: relative;
+}
+
+.login-form__password-input {
+    padding-right: 44px;
+}
+
+.login-form__password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    border-radius: 6px;
+    color: #667085;
+    background: transparent;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.login-form__password-toggle:hover {
+    color: #344054;
+}
+
+.login-form__password-toggle:focus-visible {
+    outline: 2px solid #1565c0;
+    outline-offset: 2px;
+}
+
+.login-form__password-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.login-form__password-icon img {
+    display: block;
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    opacity: 0.8;
+}
+
+.login-form__password-icon--open {
+    display: none;
+}
+
+.login-form__password-toggle[aria-pressed='true'] .login-form__password-icon--closed {
+    display: none;
+}
+
+.login-form__password-toggle[aria-pressed='true'] .login-form__password-icon--open {
+    display: flex;
+}

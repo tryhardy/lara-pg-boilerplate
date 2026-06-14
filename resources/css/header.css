@@ -1,0 +1,187 @@
+/* Стили шапки (partials/header) */
+.header {
+    padding: 15px;
+    position: relative;
+    box-shadow: 0px 4px 10px 0px rgba(140, 140, 140, 0.1);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.header__logo {
+    max-width: 250px;
+}
+
+.header__burger {
+    display: none;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.header__burger span {
+    display: block;
+    width: 32px;
+    height: 2px;
+    background-color: #000;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.header__burger[aria-expanded='true'] span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.header__burger[aria-expanded='true'] span:nth-child(2) {
+    opacity: 0;
+}
+
+.header__burger[aria-expanded='true'] span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+.header__buttons {
+    padding-right:0px;
+}
+
+.header__menu li,
+.header__buttons li {
+    padding-left: 32px;
+}
+
+.header__menu li:first-child,
+.header__buttons li:first-child {
+    padding-left: 0;
+}
+
+.header__menu li:last-child,
+.header__buttons li:last-child {
+    padding-right: 0;
+}
+
+.header__menu li a,
+.header__buttons li a {
+    color: #000;
+    text-decoration: none;
+}
+
+.header__menu li a:hover,
+.header__buttons li a:hover {
+    color: gray;
+    transition: 0.5s;
+}
+
+.header__buttons li a {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header__buttons li a svg {
+    stroke: #8A8A9F;
+    fill: none;
+}
+
+.header__buttons li a:hover svg {
+    stroke: #c5c5cf;
+    transition: 0.5s;
+}
+
+.burger-button {
+    display:none;
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 10px 0;
+    }
+
+    .header__buttons span{
+        display: none;
+    }
+
+    .header__buttons .burger-button span{
+        display: block;
+    }
+}
+
+@media (max-width: 991px) {
+    .header .row {
+        position: relative;
+    }
+
+    .burger-button {
+        display:block;
+    }
+
+    .header__logo {
+        max-width: 300px;
+    }
+
+    .header__burger {
+        display: inline-flex;
+        margin-left: auto;
+        margin-right: 0px;
+    }
+
+    .header__menu {
+        display: none;
+        position: absolute;
+        top: calc(100% + 12px);
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        z-index: 20;
+        position: absolute;
+        right: 0;
+        left: auto;
+        transition: 0.3s;
+    }
+
+    .header__menu.is-open {
+        display: block;
+    }
+
+    .header__menu ul {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .header__menu li {
+        padding-right: 0;
+        padding-left: 0;
+    }
+
+    .header__buttons {
+        width: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 5px;
+    }
+
+    .header__logo {
+        max-width: 140px;
+    }
+
+    .header__burger {
+        margin-right: 8px;
+    }
+
+    
+    .header__menu li,
+    .header__buttons li {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+}
